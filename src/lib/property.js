@@ -50,11 +50,19 @@ export function registerBooleanProperty(property) {
 }
 
 /**
- * Register a number property.
+ * Register an integer property.
+ * @param {string} property
+ */
+export function registerIntegerProperty(property) {
+    register(put(property, (this_, prop, defaults) => this_.validateNumber(prop, defaults)));
+}
+
+/**
+ * Register a general number property.
  * @param {string} property
  */
 export function registerNumberProperty(property) {
-    register(put(property, (this_, prop, defaults) => this_.validateNumber(prop, defaults)));
+    register(put(property, (this_, prop, defaults) => this_.validateNumber(prop, defaults), { isInteger: false }));
 }
 
 /**

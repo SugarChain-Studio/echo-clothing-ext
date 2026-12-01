@@ -2,7 +2,7 @@
 import { AssetManager } from "@local/AssetManager";
 import { createItemDialogModular } from "@local/lib/itemDialog";
 import { PartsMask } from "@local/lib/draw/partsMask";
-import { registerNumberProperty } from "@local/lib/property";
+import { registerIntegerProperty } from "@local/lib/property";
 
 /**
  * @typedef {Object} GradientCustomProperty
@@ -15,9 +15,9 @@ import { registerNumberProperty } from "@local/lib/property";
  * @typedef {GradientCustomProperty & ItemProperties} GradientItemProperties
  */
 
-registerNumberProperty("upperBound");
-registerNumberProperty("gradientSize");
-registerNumberProperty("rotation");
+registerIntegerProperty("upperBound");
+registerIntegerProperty("gradientSize");
+registerIntegerProperty("rotation");
 
 /** @type {(p:ItemProperties)=>GradientItemProperties} */
 const props = (p) => p;

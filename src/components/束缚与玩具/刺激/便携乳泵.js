@@ -317,6 +317,9 @@ const asset = [
                     AfterDraw: afterDraw,
                 }),
                 DrawImages: false,
+                BaselineProperty: /** @type {PortableMilkPumpProperties} */ ({
+                    Luzi_MilkTotal: 0,
+                }),
                 Modules: [
                     {
                         Name: "Suction",

@@ -6,7 +6,12 @@ import { Type } from "@local/lib/type";
 import { createAfterDrawProcess } from "@local/lib/draw";
 import { createItemDialogModular } from "@local/lib/itemDialog";
 import { Container } from "@local/lib/container";
-import { registerBooleanProperty, registerCustomProperty, registerNumberProperty } from "@local/lib/property";
+import {
+    registerBooleanProperty,
+    registerCustomProperty,
+    registerIntegerProperty,
+    registerNumberProperty,
+} from "@local/lib/property";
 
 // Milk Vending by Yaoki
 
@@ -144,8 +149,8 @@ const layerNames = {
  */
 
 registerNumberProperty("Luzi_MilkTotal");
-registerNumberProperty("Luzi_OutputStartLeft");
-registerNumberProperty("Luzi_OutputStartRight");
+registerIntegerProperty("Luzi_OutputStartLeft");
+registerIntegerProperty("Luzi_OutputStartRight");
 registerBooleanProperty("Luzi_OutputDoneLeft");
 registerBooleanProperty("Luzi_OutputDoneRight");
 registerCustomProperty("Luzi_ContentLeft");
