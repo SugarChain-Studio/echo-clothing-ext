@@ -16,11 +16,11 @@ const asset = [
             PoseMapping: PoseMapTool.hideFullBody(),
             Layer: [
                 { Color: ["#000000"], Name: "A1", AllowTypes: { typed: 0 } },
-                { Color: ["#000000"], Name: "A2", AllowTypes: { typed: 1 }, CopyLayerColor: "A1" },
+                { Name: "A2", AllowTypes: { typed: 1 }, CopyLayerColor: "A1" },
                 { Color: ["#000000"], Name: "A3" },
-                { Color: ["#625F6C"], Name: "A4" },
-                { Color: ["#000000"], Name: "A5" },
-                { Name: "A6" },
+                { Color: ["#000000"], Name: "A4" },
+                { Color: ["#625F6C"], Name: "A5" },
+                { Color: ["#000000"], Name: "A6" },
             ],
         },
         {

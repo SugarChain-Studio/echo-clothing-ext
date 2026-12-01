@@ -97,8 +97,8 @@ const asset = [
                 DynamicAfterDraw: true,
                 Layer: [
                     { Color: ["#CCCCCC"], Name: "Tops", Priority: 8, HasImage: false },
-                    { Color: ["#CCCCCC"], Name: "Bottoms", Priority: 10, HasImage: false, CopyLayerColor: "Tops" },
-                    { Color: ["#CCCCCC"], Name: "Hands", Priority: 28, HasImage: false, CopyLayerColor: "Tops" },
+                    { Name: "Bottoms", Priority: 10, HasImage: false, CopyLayerColor: "Tops" },
+                    { Name: "Hands", Priority: 28, HasImage: false, CopyLayerColor: "Tops" },
                 ],
                 Hide: ["Eyes", "Eyes2", "Mouth", "Nipples", "Pussy", "Blush", "EyeShadow", "Eyebrows"],
             },
