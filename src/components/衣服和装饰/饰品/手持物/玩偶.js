@@ -99,6 +99,7 @@ const plushieRooms = [
     { abbr: "zss", name: "这是啥" },
     { abbr: "xzc", name: "雪儿的珍藏" },
     { abbr: "yoro", name: "yorozuya" },
+    { abbr: "ldx", name: "老东西" },
     { abbr: "l", name: { CN: "(路过的玩偶)", EN: "(Wanderers)" } },
 ];
 
@@ -410,7 +411,7 @@ const plushieItems = [
     { name: "柴柴", roomAbbr: "nest" },
     { name: "辛西婭2", roomAbbr: "nest" },
     { name: "優米", roomAbbr: "nest" },
-    { name: "Lana", roomAbbr: "nest" },
+    { name: "Lana", roomAbbr: "ldx" },
     { name: "枳", roomAbbr: "nest" },
     { name: "Arco", roomAbbr: "nest" },
     { name: "Rinko", roomAbbr: "l" },
@@ -551,6 +552,9 @@ const plushieItems = [
     { name: "娅娅", roomAbbr: "yjxw" },
     { name: "蓓蓓(泡泡粉)", roomAbbr: "yjxw" },
     { name: "蓓蓓(云锦白)", roomAbbr: "yjxw" },
+    { name: "蓓蓓(风信紫)", roomAbbr: "yjxw" },
+    { name: "曲奇", roomAbbr: "yjxw" },
+    { name: "拿铁", roomAbbr: "yjxw" },
 
     // 血天使的住所
     { name: "小粽子", roomAbbr: "xts" },
@@ -705,11 +709,16 @@ const plushieItems = [
     // 雪儿的珍藏
     { name: "寒江雪", roomAbbr: "xzc" },
     { name: "雪和miya", roomAbbr: "xzc" },
+    { name: "月月", roomAbbr: "xzc", fileName: "月月1" },
 
     // yorozuya
     { name: "卷卷", roomAbbr: "yoro" },
     { name: "uu大王", roomAbbr: "yoro" },
     { name: "小唯", roomAbbr: "yoro" },
+
+    // 老东西
+    { name: "Lana1", roomAbbr: "ldx" },
+    { name: "Lana2", roomAbbr: "ldx" },
 
     // 路过的玩偶
     { name: "li", roomAbbr: "l" },
@@ -942,7 +951,7 @@ const optionCount = asset.Layer.reduce((pv, cv) => {
     const Key = Object.keys(cv.AllowTypes)[0];
     Access.set(pv, Key, Math.max(Access.getOr(pv, Key, 0), Access.getOr(cv.AllowTypes, Key, 0)));
     return pv;
-}, /** @type { Record<string, Number> } */ ({}));
+}, /** @type { Record<string, Number> } */({}));
 
 /**
  * 生成模块定义
@@ -967,7 +976,7 @@ const typedLayerNames = /** @type {AssetLayerDefinition[]}*/ (asset.Layer).reduc
     const idx = Access.getOr(cv.AllowTypes, k, 0);
     pv[k][idx] = cv.Name;
     return pv;
-}, /** @type { Record<keyof typeof typeNameNext, Record<number,string>> } */ ({}));
+}, /** @type { Record<keyof typeof typeNameNext, Record<number,string>> } */({}));
 
 /** 注册菜单模块 */
 modules.forEach((m) => {
@@ -1008,7 +1017,7 @@ const layerNames = /** @type {AssetLayerDefinition[]}*/ (asset.Layer).reduce((pv
     const [k, v] = Object.entries(cv.AllowTypes)[0];
     pv[`${takeShortName(typeNameNext[k], "CN")}${v}`] = cv.Name;
     return pv;
-}, /** @type { Record<string,string> } */ ({}));
+}, /** @type { Record<string,string> } */({}));
 
 const cnDialog = DialogTools.dialogGenerator(
     modules,
