@@ -47,8 +47,8 @@ export default function () {
         "const XOffset = CharacterAppearanceXOffset(C, HeightRatio);":
             "const XOffset = CharacterAppearanceXOffset(C, HeightRatio) + 250 * HeightRatio",
 
-        "DrawImageEx(Canvas, DrawCanvas, X + XOffset * Zoom":
-            "DrawImageEx(Canvas, DrawCanvas, X + (XOffset - 500 * HeightRatio) * Zoom",
+        "DrawImageEx(Canvas, destCanvas, X + XOffset * Zoom":
+            "DrawImageEx(Canvas, destCanvas, X + (XOffset - 500 * HeightRatio) * Zoom",
     });
 
     HookManager.hookFunction("DrawCharacter", 10, (args, next) => {
