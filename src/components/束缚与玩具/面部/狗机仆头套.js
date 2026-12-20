@@ -6,7 +6,7 @@ import { createAfterDrawProcess } from "@local/lib/draw";
 const afterDraw = createAfterDrawProcess("text", {}, (_, data) => data).onLayer("text", (drawData, data) => {
     const { C, A, Color, Property, X, Y, AlphaMasks, drawCanvas, drawCanvasBlink } = drawData;
 
-    if (Property.TypeRecord.t !== 0) return;
+    if ((Property.TypeRecord?.t ?? 0) !== 0) return;
     if (!Property.Text) return;
 
     const thisConfig = { w: 80, y: 8, r: 200 };

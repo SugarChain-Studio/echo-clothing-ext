@@ -74,7 +74,7 @@ function scriptDraw(data, originalFunction, drawData) {
     const { C, Item, PersistentData } = drawData;
     const Data = PersistentData();
 
-    if (Item.Property?.TypeRecord?.f === 0) {
+    if ((Item.Property?.TypeRecord?.f ?? 0) === 0) {
         Tools.drawUpdate(C, Data);
     }
 }
@@ -99,7 +99,7 @@ const afterDraw = createAfterDrawProcess("modular", /** @type {CanvasCacheData} 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
         Tools.getAssetImageThen(drawData).then((img) => {
-            if (Property.TypeRecord.f === 0) {
+            if ((Property.TypeRecord?.f ?? 0) === 0) {
                 const Alpha =
                     Math.sin((Date.now() / 1000 + C.MemberNumber) * Math.PI * 2 * 0.2 + thisPhase) * 0.3 + 0.7;
                 ctx.fillStyle = `${Color}${Alpha.toString(16).slice(2, 4)}`;
