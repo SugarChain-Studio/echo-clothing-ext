@@ -513,7 +513,7 @@ function updateRuns(player, data, item) {
     data.ArousalCheckTimer += delta;
 
     // LSCG 联动
-    if (property.TypeRecord.a === 1) {
+    if (property.TypeRecord?.a === 1) {
         data.LSCGTimer ??= now;
         if (now - data.LSCGTimer > LSCG.breathInterval) {
             data.LSCGTimer = now;
