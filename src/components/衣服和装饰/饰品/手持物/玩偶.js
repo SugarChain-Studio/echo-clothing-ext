@@ -100,6 +100,7 @@ const plushieRooms = [
     { abbr: "xzc", name: "雪儿的珍藏" },
     { abbr: "yoro", name: "yorozuya" },
     { abbr: "ldx", name: "老东西" },
+    { abbr: "mmdm", name: "魅魔的梦" },
     { abbr: "l", name: { CN: "(路过的玩偶)", EN: "(Wanderers)" } },
 ];
 
@@ -724,8 +725,11 @@ const plushieItems = [
     { name: "Lana1", roomAbbr: "ldx" },
     { name: "Lana2", roomAbbr: "ldx" },
 
+    // 魅魔的梦
+    { name: "li", roomAbbr: "mmdm" },
+    { name: "瑚珀", roomAbbr: "mmdm" },
+
     // 路过的玩偶
-    { name: "li", roomAbbr: "l" },
     { name: "YouXiang", roomAbbr: "l" },
     { name: "泠雨", roomAbbr: "l" },
     { name: "墨芸", roomAbbr: "l" },
