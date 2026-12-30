@@ -69,6 +69,26 @@ const assets = [
             },
         },
     ],
+    [
+        {
+            Name: "帽子4",
+            Random: false,
+            Left: 0,
+            Top: 0,
+            Priority: 7,
+            Layer: [
+                { Name: "A1" },
+                { Name: "A2" },
+            ],
+        },
+        {
+            translation: { CN: "帽子4", EN: "Hat 4" },
+            layerNames: {
+                CN: { A1: "1", A2: "2" },
+                EN: { A1: "1", A2: "2" },
+            },
+        },
+    ],
 ];
 
 export default function () {
