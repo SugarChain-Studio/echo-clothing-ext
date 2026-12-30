@@ -156,6 +156,7 @@ const assets = [
     makeFH("前发70"),
     makeFH("前发71", { Layer: [{ Name: "A1" }, { Name: "A2" }, { Name: "A3" }] }),
     makeFH("前发72"),
+    makeFH("前发73", { Layer: [{ Name: "A1" }, { Name: "A2" }] }),
 ];
 
 export default function () {
