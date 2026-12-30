@@ -687,6 +687,10 @@ const plushieItems = [
     { name: "Remilia", roomAbbr: "RBS" },
     { name: "谧娆", roomAbbr: "RBS" },
     { name: "小舞", roomAbbr: "RBS" },
+    { name: "知己", roomAbbr: "RBS" },
+    { name: "清寒", roomAbbr: "RBS" },
+    { name: "抹抹", roomAbbr: "RBS" },
+    { name: "Selena", roomAbbr: "RBS" },
 
     // 九灣
     { name: "清芙", roomAbbr: "jy" },
